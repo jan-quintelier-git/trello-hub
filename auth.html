@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trello Hub – inloggen</title>
+<style>body{font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;display:grid;place-items:center;min-height:100vh;margin:0;color:#172b4d}</style>
+</head>
+<body>
+<p id="msg">Bezig met inloggen…</p>
+<script>
+// Trello stuurt de gebruiker hierheen met #token=… in de URL.
+{
+  const token = new URLSearchParams(location.hash.slice(1)).get("token");
+  const msg = document.getElementById("msg");
+  if (!token) {
+    msg.textContent = "Inloggen is niet gelukt. Sluit dit venster en probeer opnieuw.";
+  } else {
+    try { localStorage.setItem("hub.token", JSON.stringify(token)); } catch (e) {}
+    history.replaceState(null, "", location.pathname); // token niet in de geschiedenis laten
+    if (window.opener) {
+      // Binnen de Power-Up heeft het iframe eigen opslag: geef het token rechtstreeks door.
+      try { window.opener.postMessage({ type: "hub-token", token }, location.origin); } catch (e) {}
+      msg.textContent = "Ingelogd. Dit venster sluit vanzelf.";
+      setTimeout(() => window.close(), 300);
+    } else {
+      location.replace("index.html");
+    }
+  }
+}
+</script>
+</body>
+</html>

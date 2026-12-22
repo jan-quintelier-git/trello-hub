@@ -1,0 +1,2344 @@
+{
+ "version": 1,
+ "generated": "2026-12-18",
+ "source": "https://claude.ai/artifact/3szLhe6k5rvLck2wgykRBr",
+ "statuses": [
+  "To do",
+  "In progress",
+  "Waiting",
+  "Review",
+  "Done"
+ ],
+ "boards": {
+  "6557423bf73c6c24b47ca25c": {
+   "name": "BENELUX - Resizes",
+   "short": "Resizes",
+   "statusFieldId": "655f1c089328e38fb2c803c1"
+  },
+  "64d4bfccf9629fae01841f52": {
+   "name": "NL - POS Branded Promotions",
+   "short": "NL POS",
+   "statusFieldId": "64d4cb23da30300a9fff336c"
+  },
+  "63bd67d19f0b5a01775653d1": {
+   "name": "NL - designers & online marketing",
+   "short": "NL Online",
+   "statusFieldId": "63e22ab34943c0654bb4108c"
+  },
+  "648ac42f6f736d23d5472007": {
+   "name": "NL - Graphic designers - Print",
+   "short": "NL Print",
+   "statusFieldId": "64cbad6f31d0ae5f00193e1d"
+  },
+  "65af95766bf4dbb0f7a48f2c": {
+   "name": "Brandpages/suppliers requests BENELUX",
+   "short": "Brandpages",
+   "statusFieldId": "65c4e514b02169537fc40eec"
+  },
+  "625e9c0db4ee3c43adc05108": {
+   "name": "BE - designers & online marketing",
+   "short": "BE Online",
+   "statusFieldId": "62a72d2f6c759e2f302450b4"
+  },
+  "62c57d5a0b0f305abdc47b41": {
+   "name": "LUX - designers & online marketing & CRM",
+   "short": "LUX Online",
+   "statusFieldId": "63bd622925d2180179820e05"
+  },
+  "642ed834de2705e4050fa3c8": {
+   "name": "BELUX - Graphic designers - Print",
+   "short": "BELUX Print",
+   "statusFieldId": "643668e6eab5913793134263"
+  },
+  "64d1027de2501d3bb4ba0839": {
+   "name": "Cleanup webpages",
+   "short": "Cleanup",
+   "statusFieldId": "661f834703a82d1a921518ff"
+  }
+ },
+ "statusOptions": {
+  "655f1c099328e38fb2c803c2": {
+   "board": "6557423bf73c6c24b47ca25c",
+   "text": "To do",
+   "color": "yellow",
+   "hub": "To do"
+  },
+  "655f1c099328e38fb2c803c3": {
+   "board": "6557423bf73c6c24b47ca25c",
+   "text": "In progress",
+   "color": "purple",
+   "hub": "In progress"
+  },
+  "655f1c099328e38fb2c803c4": {
+   "board": "6557423bf73c6c24b47ca25c",
+   "text": "Done",
+   "color": "lime",
+   "hub": "Done"
+  },
+  "66ebcbc3c06ca9134be0868e": {
+   "board": "6557423bf73c6c24b47ca25c",
+   "text": "Waiting for info",
+   "color": "pink",
+   "hub": "Waiting"
+  },
+  "64d4cb23da30300a9fff336d": {
+   "board": "64d4bfccf9629fae01841f52",
+   "text": "To do",
+   "color": "red",
+   "hub": "To do"
+  },
+  "64d4cb23da30300a9fff336e": {
+   "board": "64d4bfccf9629fae01841f52",
+   "text": "In progress",
+   "color": "purple",
+   "hub": "In progress"
+  },
+  "64d4cb23da30300a9fff3370": {
+   "board": "64d4bfccf9629fae01841f52",
+   "text": "In review",
+   "color": "yellow",
+   "hub": "Review"
+  },
+  "64d4cb23da30300a9fff3371": {
+   "board": "64d4bfccf9629fae01841f52",
+   "text": "Approved",
+   "color": "green",
+   "hub": "Done"
+  },
+  "64d4cb23da30300a9fff336f": {
+   "board": "64d4bfccf9629fae01841f52",
+   "text": "Awaiting input",
+   "color": "blue",
+   "hub": "Waiting"
+  },
+  "68dcc7e116dad9818d42d340": {
+   "board": "64d4bfccf9629fae01841f52",
+   "text": "Done",
+   "color": "pink",
+   "hub": "Done"
+  },
+  "63e22ab34943c0654bb4108d": {
+   "board": "63bd67d19f0b5a01775653d1",
+   "text": "To do",
+   "color": "pink",
+   "hub": "To do"
+  },
+  "63e22ab34943c0654bb4108e": {
+   "board": "63bd67d19f0b5a01775653d1",
+   "text": "In progress",
+   "color": "orange",
+   "hub": "In progress"
+  },
+  "63e22ab34943c0654bb4108f": {
+   "board": "63bd67d19f0b5a01775653d1",
+   "text": "Done",
+   "color": "green",
+   "hub": "Done"
+  },
+  "63e22ab34943c0654bb41090": {
+   "board": "63bd67d19f0b5a01775653d1",
+   "text": "In review",
+   "color": "yellow",
+   "hub": "Review"
+  },
+  "642e7b8748699c771b3658bb": {
+   "board": "63bd67d19f0b5a01775653d1",
+   "text": "Implementing Feedback",
+   "color": "sky",
+   "hub": "In progress"
+  },
+  "63e22ab34943c0654bb41091": {
+   "board": "63bd67d19f0b5a01775653d1",
+   "text": "Approved",
+   "color": "purple",
+   "hub": "Done"
+  },
+  "64df669d347feb6df57b6ea1": {
+   "board": "63bd67d19f0b5a01775653d1",
+   "text": "On hold",
+   "color": "blue",
+   "hub": "Waiting"
+  },
+  "686f6fa3d984735f23c78717": {
+   "board": "63bd67d19f0b5a01775653d1",
+   "text": "Can Be Archived",
+   "color": "lime",
+   "hub": "Done"
+  },
+  "63e22ab34943c0654bb41092": {
+   "board": "63bd67d19f0b5a01775653d1",
+   "text": "Not sure",
+   "color": "none",
+   "hub": "To do"
+  },
+  "67e6bee1b39e121bbb47f209": {
+   "board": "63bd67d19f0b5a01775653d1",
+   "text": "Waiting on input",
+   "color": "none",
+   "hub": "Waiting"
+  },
+  "64cbad6f31d0ae5f00193e1e": {
+   "board": "648ac42f6f736d23d5472007",
+   "text": "To do",
+   "color": "red",
+   "hub": "To do"
+  },
+  "64cbad6f31d0ae5f00193e1f": {
+   "board": "648ac42f6f736d23d5472007",
+   "text": "In progress",
+   "color": "sky",
+   "hub": "In progress"
+  },
+  "64cbad6f31d0ae5f00193e21": {
+   "board": "648ac42f6f736d23d5472007",
+   "text": "In review",
+   "color": "yellow",
+   "hub": "Review"
+  },
+  "64cbad6f31d0ae5f00193e22": {
+   "board": "648ac42f6f736d23d5472007",
+   "text": "Approved",
+   "color": "lime",
+   "hub": "Done"
+  },
+  "64cbad6f31d0ae5f00193e20": {
+   "board": "648ac42f6f736d23d5472007",
+   "text": "Done",
+   "color": "blue",
+   "hub": "Done"
+  },
+  "66b1ef83f9186572f5491ecb": {
+   "board": "648ac42f6f736d23d5472007",
+   "text": "Awaiting Input",
+   "color": "purple",
+   "hub": "Waiting"
+  },
+  "68b01733c6b309ac1081e716": {
+   "board": "648ac42f6f736d23d5472007",
+   "text": "On hold",
+   "color": "pink",
+   "hub": "Waiting"
+  },
+  "6a350d222890f43be39a4cff": {
+   "board": "648ac42f6f736d23d5472007",
+   "text": "To do",
+   "color": "pink",
+   "hub": "To do"
+  },
+  "6a7eb0152d4c8b757e44e5a9": {
+   "board": "648ac42f6f736d23d5472007",
+   "text": "To do",
+   "color": "orange",
+   "hub": "To do"
+  },
+  "65c4e514b02169537fc40eed": {
+   "board": "65af95766bf4dbb0f7a48f2c",
+   "text": "To do",
+   "color": "orange",
+   "hub": "To do"
+  },
+  "65c4e514b02169537fc40eee": {
+   "board": "65af95766bf4dbb0f7a48f2c",
+   "text": "In progress",
+   "color": "sky",
+   "hub": "In progress"
+  },
+  "65c4e514b02169537fc40eef": {
+   "board": "65af95766bf4dbb0f7a48f2c",
+   "text": "Done",
+   "color": "blue",
+   "hub": "Done"
+  },
+  "65c4e514b02169537fc40ef0": {
+   "board": "65af95766bf4dbb0f7a48f2c",
+   "text": "In review",
+   "color": "pink",
+   "hub": "Review"
+  },
+  "65c4e514b02169537fc40ef1": {
+   "board": "65af95766bf4dbb0f7a48f2c",
+   "text": "Approved",
+   "color": "purple",
+   "hub": "Done"
+  },
+  "65c4e514b02169537fc40ef2": {
+   "board": "65af95766bf4dbb0f7a48f2c",
+   "text": "Not sure",
+   "color": "none",
+   "hub": "To do"
+  },
+  "662612b4ca9cd898276639f9": {
+   "board": "65af95766bf4dbb0f7a48f2c",
+   "text": "On Hold",
+   "color": "red",
+   "hub": "Waiting"
+  },
+  "62a72d2f6c759e2f302450b5": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "text": "To do",
+   "color": "orange",
+   "hub": "To do"
+  },
+  "62a72d2f6c759e2f302450b6": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "text": "In progress",
+   "color": "sky",
+   "hub": "In progress"
+  },
+  "62a72d2f6c759e2f302450b8": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "text": "In review",
+   "color": "pink",
+   "hub": "Review"
+  },
+  "62a72d2f6c759e2f302450b9": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "text": "Approved",
+   "color": "purple",
+   "hub": "Done"
+  },
+  "62a72d2f6c759e2f302450ba": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "text": "Not sure",
+   "color": "none",
+   "hub": "To do"
+  },
+  "656f33a42fe4f1828c540c9a": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "text": "Waiting for feedback",
+   "color": "purple",
+   "hub": "Review"
+  },
+  "656f34ad124059b6d0631219": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "text": "Done",
+   "color": "pink",
+   "hub": "Done"
+  },
+  "6616acdd2d586f62e3ffb803": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "text": "On hold",
+   "color": "red",
+   "hub": "Waiting"
+  },
+  "6616b5667277c57d3ad4ca0b": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "text": "In review",
+   "color": "yellow",
+   "hub": "Review"
+  },
+  "665dd3255289bb91b5ac6941": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "text": "Done",
+   "color": "green",
+   "hub": "Done"
+  },
+  "68874f4a20fb400cba61e53a": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "text": "In progress",
+   "color": "yellow",
+   "hub": "In progress"
+  },
+  "6a85b677757d89aa74a7b80e": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "text": "To do",
+   "color": "pink",
+   "hub": "To do"
+  },
+  "63bd622925d2180179820e07": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "text": "To do",
+   "color": "orange",
+   "hub": "To do"
+  },
+  "63bd622925d2180179820e08": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "text": "In progress",
+   "color": "sky",
+   "hub": "In progress"
+  },
+  "63bd622925d2180179820e09": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "text": "Done",
+   "color": "blue",
+   "hub": "Done"
+  },
+  "63bd622925d2180179820e0a": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "text": "In review",
+   "color": "pink",
+   "hub": "Review"
+  },
+  "63bd622925d2180179820e0b": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "text": "Approved",
+   "color": "lime",
+   "hub": "Done"
+  },
+  "63bd622925d2180179820e0c": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "text": "Not sure",
+   "color": "none",
+   "hub": "To do"
+  },
+  "673b3b09b46061021d134a99": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "text": "Waiting on content/input",
+   "color": "red",
+   "hub": "Waiting"
+  },
+  "6a2c0201aa07b91c98ed0864": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "text": "Waiting for feedback",
+   "color": "purple",
+   "hub": "Review"
+  },
+  "6842c7a3b820d9dd97a69e9d": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "text": "On hold",
+   "color": "black",
+   "hub": "Review"
+  },
+  "643668e6eab5913793134264": {
+   "board": "642ed834de2705e4050fa3c8",
+   "text": "Waiting on input",
+   "color": "blue",
+   "hub": "Waiting"
+  },
+  "6436a6a1a081c97d6afd2da0": {
+   "board": "642ed834de2705e4050fa3c8",
+   "text": "Briefing complete",
+   "color": "green",
+   "hub": "To do"
+  },
+  "651d1a8db255e278a0b5f118": {
+   "board": "642ed834de2705e4050fa3c8",
+   "text": "You can start (materials not complete)",
+   "color": "red",
+   "hub": "To do"
+  },
+  "643668e6eab5913793134265": {
+   "board": "642ed834de2705e4050fa3c8",
+   "text": "In progress",
+   "color": "yellow",
+   "hub": "In progress"
+  },
+  "643668e6eab5913793134266": {
+   "board": "642ed834de2705e4050fa3c8",
+   "text": "Waiting for feedback",
+   "color": "purple",
+   "hub": "Review"
+  },
+  "64366d1387a2bc4897d17677": {
+   "board": "642ed834de2705e4050fa3c8",
+   "text": "Feedback ready",
+   "color": "lime",
+   "hub": "In progress"
+  },
+  "643668e6eab5913793134267": {
+   "board": "642ed834de2705e4050fa3c8",
+   "text": "Done",
+   "color": "pink",
+   "hub": "Done"
+  },
+  "67caaf1420e22c9eb4d1c347": {
+   "board": "642ed834de2705e4050fa3c8",
+   "text": "To do",
+   "color": "orange",
+   "hub": "To do"
+  },
+  "685139829cbdd08ca8a9993d": {
+   "board": "642ed834de2705e4050fa3c8",
+   "text": "On hold",
+   "color": "red",
+   "hub": "Waiting"
+  },
+  "69c244a39810973009f49c11": {
+   "board": "642ed834de2705e4050fa3c8",
+   "text": "Awaiting Input",
+   "color": "purple",
+   "hub": "Waiting"
+  },
+  "6a3a19d12418b81199cab718": {
+   "board": "642ed834de2705e4050fa3c8",
+   "text": "To do",
+   "color": "pink",
+   "hub": "To do"
+  },
+  "661f834703a82d1a92151901": {
+   "board": "64d1027de2501d3bb4ba0839",
+   "text": "To do",
+   "color": "yellow",
+   "hub": "To do"
+  },
+  "661f834703a82d1a92151902": {
+   "board": "64d1027de2501d3bb4ba0839",
+   "text": "In progress",
+   "color": "purple",
+   "hub": "In progress"
+  },
+  "661f834703a82d1a92151903": {
+   "board": "64d1027de2501d3bb4ba0839",
+   "text": "Done",
+   "color": "lime",
+   "hub": "Done"
+  },
+  "66bc6349d305cb9188c72dd6": {
+   "board": "64d1027de2501d3bb4ba0839",
+   "text": "Waiting on input",
+   "color": "orange",
+   "hub": "Waiting"
+  }
+ },
+ "lists": {
+  "64d4ca742cd7c26c96804f42": {
+   "board": "64d4bfccf9629fae01841f52",
+   "name": "Pakketten 📦",
+   "hub": "To do"
+  },
+  "64d4ca83aa726eee880b2d14": {
+   "board": "64d4bfccf9629fae01841f52",
+   "name": "To Do 💌",
+   "hub": "To do"
+  },
+  "64d4ca8d391026eceae44163": {
+   "board": "64d4bfccf9629fae01841f52",
+   "name": "WT1 😊",
+   "hub": "In progress"
+  },
+  "64d4ca95a6c043237f477ea0": {
+   "board": "64d4bfccf9629fae01841f52",
+   "name": "WT2 🤗",
+   "hub": "In progress"
+  },
+  "64d4ca9dc492b13082ec4b8f": {
+   "board": "64d4bfccf9629fae01841f52",
+   "name": "WT3 🤩",
+   "hub": "In progress"
+  },
+  "64d4caa4131719b13d67c04c": {
+   "board": "64d4bfccf9629fae01841f52",
+   "name": "WT4 🥳",
+   "hub": "In progress"
+  },
+  "690487cc99729bac1c80124a": {
+   "board": "64d4bfccf9629fae01841f52",
+   "name": "✔ Akkoord",
+   "hub": "Done"
+  },
+  "64d4cab4afc9bc71f68d7db9": {
+   "board": "64d4bfccf9629fae01841f52",
+   "name": "Done",
+   "hub": "Done"
+  },
+  "69245d2582de3a0d21c70700": {
+   "board": "64d4bfccf9629fae01841f52",
+   "name": "tijdelijk",
+   "hub": "Negeren"
+  },
+  "682f26fadf9f0f720806e4b9": {
+   "board": "64d4bfccf9629fae01841f52",
+   "name": "Drukklaar Mamuna",
+   "hub": "Negeren"
+  },
+  "64cbab88f5c508f0c765888f": {
+   "board": "648ac42f6f736d23d5472007",
+   "name": "Sjablonen",
+   "hub": "Negeren"
+  },
+  "694509c2e8ebcdd316039d12": {
+   "board": "648ac42f6f736d23d5472007",
+   "name": "Forecast",
+   "hub": "To do"
+  },
+  "64cbab5fd1adff44e4316a65": {
+   "board": "648ac42f6f736d23d5472007",
+   "name": "To Do 🌸",
+   "hub": "To do"
+  },
+  "64cbab6453dbbc4df8ed0be0": {
+   "board": "648ac42f6f736d23d5472007",
+   "name": "WT 1 😊",
+   "hub": "In progress"
+  },
+  "64cbab68c4f676ef16473de5": {
+   "board": "648ac42f6f736d23d5472007",
+   "name": "WT 2 🤗",
+   "hub": "In progress"
+  },
+  "64cbab6ce2c0d05c3f1dfd2c": {
+   "board": "648ac42f6f736d23d5472007",
+   "name": "WT 3 🤩",
+   "hub": "In progress"
+  },
+  "64cbab7044764cc04b4b7e59": {
+   "board": "648ac42f6f736d23d5472007",
+   "name": "WT4 🥳",
+   "hub": "In progress"
+  },
+  "64cbab797f05005e87571eac": {
+   "board": "648ac42f6f736d23d5472007",
+   "name": "Done ✔",
+   "hub": "Done"
+  },
+  "69a6aa1af07d7ef249db631b": {
+   "board": "648ac42f6f736d23d5472007",
+   "name": "Opvolging nodig",
+   "hub": "Negeren"
+  },
+  "63d2482aa1cf4bf57ad83d02": {
+   "board": "63bd67d19f0b5a01775653d1",
+   "name": "OCHTEND UPDATE BY 10AM - MOST URGENT TOPICS ARE HANDLED BEFORE 11:30 AM",
+   "hub": "To do"
+  },
+  "63d248369695f60c065c5deb": {
+   "board": "63bd67d19f0b5a01775653d1",
+   "name": "PLANNING X-1",
+   "hub": "To do"
+  },
+  "63d2462728f9cd08f81980d8": {
+   "board": "63bd67d19f0b5a01775653d1",
+   "name": "CAMPAGNES - PROMOS X-3",
+   "hub": "Status uit kaart"
+  },
+  "63d246b5eaafa3161ab44985": {
+   "board": "63bd67d19f0b5a01775653d1",
+   "name": "CAMPAGNE - BANNERS X-3",
+   "hub": "Status uit kaart"
+  },
+  "6aa93cbe50d0af4a84a410be": {
+   "board": "63bd67d19f0b5a01775653d1",
+   "name": "VIDEOS X-3",
+   "hub": "Status uit kaart"
+  },
+  "63d24708c2fd1b7fc99c6bf5": {
+   "board": "63bd67d19f0b5a01775653d1",
+   "name": "CONTENT PAGES + SHOP + TIKTOK + NIEUW | X-3",
+   "hub": "Status uit kaart"
+  },
+  "6490144dbf5d64ac51118f40": {
+   "board": "63bd67d19f0b5a01775653d1",
+   "name": "NEWSLETTERS",
+   "hub": "Status uit kaart"
+  },
+  "63d248189fca4d7eca7bcbd4": {
+   "board": "63bd67d19f0b5a01775653d1",
+   "name": "SMALL REQUESTS",
+   "hub": "Status uit kaart"
+  },
+  "65ccbb5ede4478174745016b": {
+   "board": "63bd67d19f0b5a01775653d1",
+   "name": "APP",
+   "hub": "Status uit kaart"
+  },
+  "63d2495101e9c0fc09021184": {
+   "board": "63bd67d19f0b5a01775653d1",
+   "name": "OTHER PROJECTS + DOT X-6",
+   "hub": "Status uit kaart"
+  },
+  "63d2484e3d76f1459082464d": {
+   "board": "63bd67d19f0b5a01775653d1",
+   "name": "EDONA",
+   "hub": "Status uit kaart"
+  },
+  "63d2484b6fbb7c2ba3a8ebff": {
+   "board": "63bd67d19f0b5a01775653d1",
+   "name": "FAZILET",
+   "hub": "Status uit kaart"
+  },
+  "63d248481e6ef740d6bb2f02": {
+   "board": "63bd67d19f0b5a01775653d1",
+   "name": "LAURENT",
+   "hub": "Status uit kaart"
+  },
+  "6aedb860f96eaf90992937ed": {
+   "board": "63bd67d19f0b5a01775653d1",
+   "name": "TEMPORARY ARCHIVE",
+   "hub": "Done"
+  },
+  "68be86d424bccd8decd845f1": {
+   "board": "63bd67d19f0b5a01775653d1",
+   "name": "OCHTEND UPDATE BY 10AM - MOST URGENT TOPICS ARE HANDLED BEFORE 11:30 AM",
+   "hub": "Negeren"
+  },
+  "6b07ebe3a0bc04652f72a96a": {
+   "board": "63bd67d19f0b5a01775653d1",
+   "name": "TO DO | 24/11 vanaf 10u - deze ochtend 26/11",
+   "hub": "Negeren"
+  },
+  "63d2470b8090baa30d804495": {
+   "board": "63bd67d19f0b5a01775653d1",
+   "name": "GWP's X-3",
+   "hub": "Negeren"
+  },
+  "63d245ed406be298d75c95e1": {
+   "board": "63bd67d19f0b5a01775653d1",
+   "name": "PROMOTIONS",
+   "hub": "Negeren"
+  },
+  "63d2480dadeebd5eff478260": {
+   "board": "63bd67d19f0b5a01775653d1",
+   "name": "BANNERS - VARIA X-3",
+   "hub": "Negeren"
+  },
+  "63d247fd173e01235bbbe26c": {
+   "board": "63bd67d19f0b5a01775653d1",
+   "name": "LIVE EVENTS / MASTERCLASSES deadline x-3",
+   "hub": "Negeren"
+  },
+  "63d246d034978a39686b9747": {
+   "board": "63bd67d19f0b5a01775653d1",
+   "name": "CAMPAGNE - SUBCATEGORIES",
+   "hub": "Negeren"
+  },
+  "63d245e33bd508ff2e7411ae": {
+   "board": "63bd67d19f0b5a01775653d1",
+   "name": "BEAUTY DEAL",
+   "hub": "Negeren"
+  },
+  "63d24857d747202726caf833": {
+   "board": "63bd67d19f0b5a01775653d1",
+   "name": "ARCHIVE",
+   "hub": "Negeren"
+  },
+  "63e4ba8c5598aa6b0b7c86e0": {
+   "board": "63bd67d19f0b5a01775653d1",
+   "name": "TEMPLATES",
+   "hub": "Negeren"
+  },
+  "62fcbe4e57ae9487e12049f7": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "name": "SHOPS deadline x-4",
+   "hub": "Status uit kaart"
+  },
+  "62fcbe599bd3fd852a01c448": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "name": "RECAP deadline x-1",
+   "hub": "Status uit kaart"
+  },
+  "62fcbe5e43f41f0b256ce46a": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "name": "BIG PROMOTIONS deadline x-4",
+   "hub": "Status uit kaart"
+  },
+  "62fcbe656126a50c374c5d11": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "name": "BRANDS (catman) PROMOTIONS deadline x-4",
+   "hub": "Status uit kaart"
+  },
+  "62fcbe6b2de157286b1cd62e": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "name": "GOB PROMOTIONS deadline x-4",
+   "hub": "Status uit kaart"
+  },
+  "62fcbe8bd4b3790d795e0e04": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "name": "CRM deadline X-2",
+   "hub": "Status uit kaart"
+  },
+  "62fcbeb7546b1929fccba239": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "name": "OTHER PROJECTS x-2",
+   "hub": "Status uit kaart"
+  },
+  "66ed86a7b2a1c97f8a230ada": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "name": "Repetitive task",
+   "hub": "Status uit kaart"
+  },
+  "68de4b7ea71effb676239c57": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "name": "BLACK FRIDAY",
+   "hub": "Status uit kaart"
+  },
+  "6a60965186c392c009fdc933": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "name": "ELISA'S TASKS",
+   "hub": "Status uit kaart"
+  },
+  "625e9c9fc755bf5dd73e2135": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "name": "JENNI'S TASKS",
+   "hub": "Status uit kaart"
+  },
+  "66e2e75bc2817d6194368c83": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "name": "Automatisatie",
+   "hub": "Negeren"
+  },
+  "62fcbe9c16ff4343c6b87fdb": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "name": "Diversity",
+   "hub": "Status uit kaart"
+  },
+  "6b07fd1eb934594409666f7a": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "name": "25/11 to do",
+   "hub": "Negeren"
+  },
+  "65113419ba739439778b87da": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "name": "Jenni Deze week",
+   "hub": "Negeren"
+  },
+  "62fcbe722d44de54d06003dc": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "name": "CONTENT PAGES deadline x-3",
+   "hub": "Negeren"
+  },
+  "62fcbe7f9271ff2a13b84e80": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "name": "Diversiteitscomité",
+   "hub": "Negeren"
+  },
+  "62fcbea965b922775b7c7296": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "name": "OTHER PROJECTS",
+   "hub": "Negeren"
+  },
+  "62fcbebb84f0b856b3d8066b": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "name": "ARCHIVE",
+   "hub": "Negeren"
+  },
+  "6a046e03d196f21d5f195658": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "name": "ARCHIVE",
+   "hub": "Negeren"
+  },
+  "63bd62bf5d25ee0171a89136": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "name": "JENNI'S TASKS",
+   "hub": "Negeren"
+  },
+  "693f417f03326861750607a4": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "name": "TO REMEMBER jenni",
+   "hub": "Negeren"
+  },
+  "661f8c408102d2de97a7ba36": {
+   "board": "64d1027de2501d3bb4ba0839",
+   "name": "Briefings online marketing",
+   "hub": "To do"
+  },
+  "67cf43d0331d9e8f009ab94d": {
+   "board": "64d1027de2501d3bb4ba0839",
+   "name": "Briefings Charlotte/Stefanie",
+   "hub": "To do"
+  },
+  "667ab34f9fe85736097f30c9": {
+   "board": "64d1027de2501d3bb4ba0839",
+   "name": "Briefings Kelly",
+   "hub": "To do"
+  },
+  "64d10286ad4b3b9cf30761ac": {
+   "board": "64d1027de2501d3bb4ba0839",
+   "name": "To do designers",
+   "hub": "To do"
+  },
+  "64d10287be60cf2a50b8cd21": {
+   "board": "64d1027de2501d3bb4ba0839",
+   "name": "Done door designers",
+   "hub": "Review"
+  },
+  "667bcc6020f14937daa44b10": {
+   "board": "64d1027de2501d3bb4ba0839",
+   "name": "To check Marijke/Tine",
+   "hub": "Review"
+  },
+  "667bcec23c07d3e16ece6ec8": {
+   "board": "64d1027de2501d3bb4ba0839",
+   "name": "Done Tine/Marijke",
+   "hub": "Done"
+  },
+  "64d1028307b866c449e19cc2": {
+   "board": "64d1027de2501d3bb4ba0839",
+   "name": "To do",
+   "hub": "Negeren"
+  },
+  "66b233f143937bdf837460d7": {
+   "board": "64d1027de2501d3bb4ba0839",
+   "name": "Briefings Tine",
+   "hub": "Negeren"
+  },
+  "66b4bd6026a88d32148a7d14": {
+   "board": "64d1027de2501d3bb4ba0839",
+   "name": "Briefings Stefanie",
+   "hub": "Negeren"
+  },
+  "64d102b43b07793a1c686bff": {
+   "board": "64d1027de2501d3bb4ba0839",
+   "name": "Vraagstukken",
+   "hub": "Negeren"
+  },
+  "65c4dfc12ec123dbbc342098": {
+   "board": "65af95766bf4dbb0f7a48f2c",
+   "name": "TEMPLATES - DO NOT TOUCH",
+   "hub": "Negeren"
+  },
+  "65af95a6a1fcb205116e82a6": {
+   "board": "65af95766bf4dbb0f7a48f2c",
+   "name": "BRANDPAGES X-3",
+   "hub": "Status uit kaart"
+  },
+  "66b06f07483c7b31bcb99fd8": {
+   "board": "65af95766bf4dbb0f7a48f2c",
+   "name": "Issues",
+   "hub": "Waiting"
+  },
+  "65afa388b39ab21c04251411": {
+   "board": "65af95766bf4dbb0f7a48f2c",
+   "name": "SUBBRANDPAGES X-3",
+   "hub": "Status uit kaart"
+  },
+  "65af95ac8dcbe20257d76949": {
+   "board": "65af95766bf4dbb0f7a48f2c",
+   "name": "ENHANCED PDP's X-3",
+   "hub": "Status uit kaart"
+  },
+  "69b405aa6e5a41c86e2f6f84": {
+   "board": "65af95766bf4dbb0f7a48f2c",
+   "name": "CONTENT PAGES X-3",
+   "hub": "Status uit kaart"
+  },
+  "65af95b2f2e6d0b2fd89060e": {
+   "board": "65af95766bf4dbb0f7a48f2c",
+   "name": "VIDEOS UPLOAD",
+   "hub": "Status uit kaart"
+  },
+  "6ad89dacf0ce05dfc8dc40b2": {
+   "board": "65af95766bf4dbb0f7a48f2c",
+   "name": "NON COMPLIANT PDP+ L'OREAL",
+   "hub": "Status uit kaart"
+  },
+  "65af95e9caf038dd105b56c3": {
+   "board": "65af95766bf4dbb0f7a48f2c",
+   "name": "ARCHIVE BRANDPAGES/SUBBRANDPAGES",
+   "hub": "Negeren"
+  },
+  "6634dbd7192b07b5f6615037": {
+   "board": "65af95766bf4dbb0f7a48f2c",
+   "name": "ARCHIVE ENHANCED PDP's",
+   "hub": "Negeren"
+  },
+  "6634dbe17423e97e4b8ad3d0": {
+   "board": "65af95766bf4dbb0f7a48f2c",
+   "name": "ARCHIVE OTHERS",
+   "hub": "Negeren"
+  },
+  "6638840afba4fe8f54cee18e": {
+   "board": "65af95766bf4dbb0f7a48f2c",
+   "name": "ARCHIVE",
+   "hub": "Negeren"
+  },
+  "655f1de75d77624b10765aff": {
+   "board": "6557423bf73c6c24b47ca25c",
+   "name": "TEMPLATE - DO NOT TOUCH",
+   "hub": "Negeren"
+  },
+  "655f17fd2ab414a34518b7c7": {
+   "board": "6557423bf73c6c24b47ca25c",
+   "name": "RESIZES UPLOAD DIRECTLY",
+   "hub": "Status uit kaart"
+  },
+  "655f1816752f44d32848a401": {
+   "board": "6557423bf73c6c24b47ca25c",
+   "name": "RESIZES UPLOAD LATER",
+   "hub": "Status uit kaart"
+  },
+  "655f1827475f8950cfc56eb6": {
+   "board": "6557423bf73c6c24b47ca25c",
+   "name": "RESIZES REALLY URGENT!",
+   "hub": "Status uit kaart"
+  },
+  "6ad6f817586ecdd5989ae207": {
+   "board": "6557423bf73c6c24b47ca25c",
+   "name": "ARCHIVE",
+   "hub": "Done"
+  },
+  "67b45a351914fbdc3aa36a84": {
+   "board": "6557423bf73c6c24b47ca25c",
+   "name": "Resizes to DAM",
+   "hub": "To do"
+  },
+  "67bd7350605684d0eebbf4db": {
+   "board": "6557423bf73c6c24b47ca25c",
+   "name": "Archief DAM",
+   "hub": "Done"
+  },
+  "655c60c278714afe3ff7a1c0": {
+   "board": "6557423bf73c6c24b47ca25c",
+   "name": "RESIZES",
+   "hub": "Negeren"
+  },
+  "655c60c5ce051fd0d2df60f5": {
+   "board": "6557423bf73c6c24b47ca25c",
+   "name": "B2B",
+   "hub": "Negeren"
+  },
+  "655c60c86186b587a84de802": {
+   "board": "6557423bf73c6c24b47ca25c",
+   "name": "DONE",
+   "hub": "Negeren"
+  },
+  "65649d943407557ee6566c96": {
+   "board": "6557423bf73c6c24b47ca25c",
+   "name": "ARCHIVE",
+   "hub": "Negeren"
+  },
+  "6ad6f79ec7ed4a2c306b7f92": {
+   "board": "6557423bf73c6c24b47ca25c",
+   "name": "DONE",
+   "hub": "Negeren"
+  },
+  "673719ac2e058e89caa44460": {
+   "board": "6557423bf73c6c24b47ca25c",
+   "name": "FOR DESIGNERS ONLY",
+   "hub": "Negeren"
+  },
+  "68c27be9122f3b2f127f6785": {
+   "board": "6557423bf73c6c24b47ca25c",
+   "name": "To Do 💌",
+   "hub": "Negeren"
+  },
+  "69ca1d309965eea860c1c374": {
+   "board": "642ed834de2705e4050fa3c8",
+   "name": "SJABLONEN (DO NOT TOUCH)",
+   "hub": "Negeren"
+  },
+  "699471361c295d3868b99e44": {
+   "board": "642ed834de2705e4050fa3c8",
+   "name": "AUTOMATISATIE",
+   "hub": "Negeren"
+  },
+  "5e28244e1ce70d532778667b": {
+   "board": "642ed834de2705e4050fa3c8",
+   "name": "UPCOMING",
+   "hub": "To do"
+  },
+  "65cf4262e5b6b1ed8451407f": {
+   "board": "642ed834de2705e4050fa3c8",
+   "name": "HR",
+   "hub": "Status uit kaart"
+  },
+  "643667559df47192168360e4": {
+   "board": "642ed834de2705e4050fa3c8",
+   "name": "ONLINE FOLDER",
+   "hub": "Status uit kaart"
+  },
+  "64366799630733ff3f9aac9a": {
+   "board": "642ed834de2705e4050fa3c8",
+   "name": "BANNERS",
+   "hub": "Status uit kaart"
+  },
+  "6436671d3f16a5d34d0a5387": {
+   "board": "642ed834de2705e4050fa3c8",
+   "name": "WOBBLERS GOB/FOLDER",
+   "hub": "Status uit kaart"
+  },
+  "64366720c86a7aaffc149845": {
+   "board": "642ed834de2705e4050fa3c8",
+   "name": "POS",
+   "hub": "Status uit kaart"
+  },
+  "6491adf35b318b075ee65aa6": {
+   "board": "642ed834de2705e4050fa3c8",
+   "name": "DIRECT MAILINGS / CRM",
+   "hub": "Status uit kaart"
+  },
+  "6839a8917cf5024297a00017": {
+   "board": "642ed834de2705e4050fa3c8",
+   "name": "MARKETINGBOOK",
+   "hub": "Status uit kaart"
+  },
+  "643667d4a3570b7d7695f8ab": {
+   "board": "642ed834de2705e4050fa3c8",
+   "name": "OTHER REQUESTS",
+   "hub": "Status uit kaart"
+  },
+  "643667cbda22347fdea09a41": {
+   "board": "642ed834de2705e4050fa3c8",
+   "name": "LOCAL MARKETING",
+   "hub": "Status uit kaart"
+  },
+  "64ae4ff9f40e2d728cc382fc": {
+   "board": "642ed834de2705e4050fa3c8",
+   "name": "VISUAL MERCHANDISING",
+   "hub": "Status uit kaart"
+  },
+  "5e28244e030b312918ebb342": {
+   "board": "642ed834de2705e4050fa3c8",
+   "name": "ARCHIVE",
+   "hub": "Done"
+  },
+  "65cf4206d06589d926edd75c": {
+   "board": "642ed834de2705e4050fa3c8",
+   "name": "B2B",
+   "hub": "Status uit kaart"
+  },
+  "6482d13b2b149c97fc3d7004": {
+   "board": "642ed834de2705e4050fa3c8",
+   "name": "ON HOLD",
+   "hub": "Waiting"
+  },
+  "5e2825993a83fc1c750935a5": {
+   "board": "642ed834de2705e4050fa3c8",
+   "name": "Waiting for a feedback",
+   "hub": "Negeren"
+  },
+  "5e28244ef5d30e8b2994dd0a": {
+   "board": "642ed834de2705e4050fa3c8",
+   "name": "In progress",
+   "hub": "Negeren"
+  },
+  "605212ebd858f95fdefbc577": {
+   "board": "642ed834de2705e4050fa3c8",
+   "name": "Waiting for some info",
+   "hub": "Negeren"
+  },
+  "64f83d200ee086988d4f423c": {
+   "board": "642ed834de2705e4050fa3c8",
+   "name": "RESIZES",
+   "hub": "Negeren"
+  },
+  "6436670454bb290b774daf42": {
+   "board": "642ed834de2705e4050fa3c8",
+   "name": "UPCOMING",
+   "hub": "Negeren"
+  },
+  "64d9eff9411458ed92ce7d83": {
+   "board": "642ed834de2705e4050fa3c8",
+   "name": "Lijst",
+   "hub": "Negeren"
+  },
+  "64366723bd2d82f67b66c064": {
+   "board": "642ed834de2705e4050fa3c8",
+   "name": "ARCHIVE",
+   "hub": "Negeren"
+  },
+  "653fbad37b329ebb5ad032d5": {
+   "board": "642ed834de2705e4050fa3c8",
+   "name": "B2B",
+   "hub": "Negeren"
+  },
+  "6467668080a482a87f877721": {
+   "board": "642ed834de2705e4050fa3c8",
+   "name": "TAKEN NL",
+   "hub": "Negeren"
+  },
+  "6436677601396ffbd2f3780f": {
+   "board": "642ed834de2705e4050fa3c8",
+   "name": "ENCART",
+   "hub": "Negeren"
+  },
+  "68ecf9fe56f8cc4801bac500": {
+   "board": "642ed834de2705e4050fa3c8",
+   "name": "Done ✔",
+   "hub": "Negeren"
+  },
+  "6b1808e74a8c85c88b005eb6": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "OCHTEND UPDATE BY 10AM - MOST URGENT TOPICS ARE HANDLED BEFORE 11:30 AM",
+   "hub": "To do"
+  },
+  "625e9c2eb305305acd9118f2": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "SHOPS deadline x-4",
+   "hub": "Status uit kaart"
+  },
+  "6287670a416e655813853906": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "RECAP deadline x-1",
+   "hub": "Status uit kaart"
+  },
+  "62a9d5312cd7387d89060355": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "BIG PROMOTIONS deadline x-4",
+   "hub": "Status uit kaart"
+  },
+  "62ebc50f2dfb1f66be286921": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "BRANDS (catman) PROMOTIONS deadline x-4",
+   "hub": "Status uit kaart"
+  },
+  "625e9c19bc30914ad7e118fe": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "GOB PROMOTIONS deadline x-4",
+   "hub": "Status uit kaart"
+  },
+  "625e9c1ff6292b2f8125ebcb": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "CONTENT PAGES deadline x-3",
+   "hub": "Status uit kaart"
+  },
+  "6295d4d35935a20392a21896": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "LIVE EVENTS / MASTERCLASSES / FORMS deadline x-3",
+   "hub": "Status uit kaart"
+  },
+  "6ac4a350f439530177ae5473": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "DIGITAL WINDOWS deadline x-2",
+   "hub": "Status uit kaart"
+  },
+  "625e9c502c688725e3b1166a": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "OTHER PROJECTS deadline x-2",
+   "hub": "Status uit kaart"
+  },
+  "6a26ad6a54f9aa5707735240": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "INSIDER GAME BIG deadline x-6",
+   "hub": "Status uit kaart"
+  },
+  "6a26ad55b2124141481856d3": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "INSIDER GAME SMALL deadline x-3",
+   "hub": "Status uit kaart"
+  },
+  "625e9c45f8c70e629f329f86": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "GWP's deadlines x-1",
+   "hub": "Status uit kaart"
+  },
+  "625e9c58f896bd42871de85a": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "SMALL REQUESTS x-2",
+   "hub": "Status uit kaart"
+  },
+  "64992c857cde71401cf1d1d0": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "CRM deadline x-2",
+   "hub": "Status uit kaart"
+  },
+  "625e9c2b74f6fd5a1e7989aa": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "APP",
+   "hub": "Status uit kaart"
+  },
+  "625e9c83d2f26a63fb6adb5d": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "MAMUNA'S TASKS",
+   "hub": "Status uit kaart"
+  },
+  "625e9c9a5d4eff325267dd3a": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "CHLOE'S TASKS",
+   "hub": "Status uit kaart"
+  },
+  "6b07fc88b5854b6a911a803b": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "24/11 & 25/11 to do",
+   "hub": "Negeren"
+  },
+  "632b22eb8d5ac200eeebae60": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "BLACK FRIDAY",
+   "hub": "Negeren"
+  },
+  "6ac5d221acdaa2748df77176": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "BLACK FRIDAY 2026",
+   "hub": "Negeren"
+  },
+  "62a9d447b985a62d6a79538d": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "TEST GLORIA",
+   "hub": "Negeren"
+  },
+  "632b229a016d8e013bd4ebcc": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "BLACK FRIDAY",
+   "hub": "Negeren"
+  },
+  "651134050161b951f2a2037e": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "BLACK FRIDAY",
+   "hub": "Negeren"
+  },
+  "66e42280b2f82433ad5c95f6": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "BLACK FRIDAY 2024",
+   "hub": "Negeren"
+  },
+  "68de2ad931c65a99e6fdc530": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "BLACK FRIDAY",
+   "hub": "Negeren"
+  },
+  "625e9c2246e1e72e462259b8": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "NEWSLETTERS deadline x-2",
+   "hub": "Negeren"
+  },
+  "6287f35fa81e648978247362": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "ARCHIVE",
+   "hub": "Negeren"
+  },
+  "625e9c8ca0a2508bc0708235": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "BESA'S TAKS",
+   "hub": "Negeren"
+  }
+ },
+ "labels": {
+  "648ac42feaa9d8e9319bf4f7": {
+   "board": "648ac42f6f736d23d5472007",
+   "name": "POS",
+   "color": "red_dark",
+   "kind": "Soort werk",
+   "effect": "Filter: soort werk"
+  },
+  "648ac42feaa9d8e9319bf4f8": {
+   "board": "648ac42f6f736d23d5472007",
+   "name": "Overig",
+   "color": "black_light",
+   "kind": "Soort werk",
+   "effect": "Filter: soort werk"
+  },
+  "648ac42feaa9d8e9319bf4f6": {
+   "board": "648ac42f6f736d23d5472007",
+   "name": "Campagne",
+   "color": "pink",
+   "kind": "Soort werk",
+   "effect": "Filter: soort werk"
+  },
+  "648ac42feaa9d8e9319bf4ec": {
+   "board": "648ac42f6f736d23d5472007",
+   "name": "Folder",
+   "color": "orange",
+   "kind": "Soort werk",
+   "effect": "Filter: soort werk"
+  },
+  "64d243a3cacdc55d3e3ff84b": {
+   "board": "648ac42f6f736d23d5472007",
+   "name": "CRM",
+   "color": "sky",
+   "kind": "Soort werk",
+   "effect": "Filter: soort werk"
+  },
+  "68a2dcc51f9a09cfd68fc134": {
+   "board": "648ac42f6f736d23d5472007",
+   "name": "Beautydeal",
+   "color": "green",
+   "kind": "Soort werk",
+   "effect": "Filter: soort werk"
+  },
+  "6978925d026c8bf6ec0a2bec": {
+   "board": "648ac42f6f736d23d5472007",
+   "name": "Mini Refit",
+   "color": "sky_dark",
+   "kind": "Soort werk",
+   "effect": "Filter: soort werk"
+  },
+  "69789211b3892e9c56a5ff74": {
+   "board": "648ac42f6f736d23d5472007",
+   "name": "Verhuizing",
+   "color": "sky_dark",
+   "kind": "Soort werk",
+   "effect": "Filter: soort werk"
+  },
+  "69789269a3c4cc5598aa73ec": {
+   "board": "648ac42f6f736d23d5472007",
+   "name": "Verduurzaming winkel",
+   "color": "sky_dark",
+   "kind": "Soort werk",
+   "effect": "Filter: soort werk"
+  },
+  "697892748da5b03ea7ff9a17": {
+   "board": "648ac42f6f736d23d5472007",
+   "name": "Major Refit",
+   "color": "sky_dark",
+   "kind": "Soort werk",
+   "effect": "Filter: soort werk"
+  },
+  "69450218b1d1a369c5126def": {
+   "board": "648ac42f6f736d23d5472007",
+   "name": "Nieuwe winkel",
+   "color": "sky_dark",
+   "kind": "Soort werk",
+   "effect": "Filter: soort werk"
+  },
+  "699427ec21aff09d30399604": {
+   "board": "648ac42f6f736d23d5472007",
+   "name": "Automatisatie",
+   "color": "purple",
+   "kind": "Soort werk",
+   "effect": "Filter: soort werk"
+  },
+  "6a101511b91964ac701f5ff6": {
+   "board": "648ac42f6f736d23d5472007",
+   "name": "Refits",
+   "color": "yellow_light",
+   "kind": "Soort werk",
+   "effect": "Filter: soort werk"
+  },
+  "68a769151895a9e3049a98ae": {
+   "board": "648ac42f6f736d23d5472007",
+   "name": "Etalagesticker",
+   "color": "yellow",
+   "kind": "Soort werk",
+   "effect": "Filter: soort werk"
+  },
+  "6a4d68a993007a78c8e64ff4": {
+   "board": "648ac42f6f736d23d5472007",
+   "name": "Sluiting winkel",
+   "color": "sky_dark",
+   "kind": "Soort werk",
+   "effect": "Filter: soort werk"
+  },
+  "6a1ef3ea03808a7f372ab1a6": {
+   "board": "648ac42f6f736d23d5472007",
+   "name": "PPP",
+   "color": "red",
+   "kind": "Soort werk",
+   "effect": "Filter: soort werk"
+  },
+  "69f9f8a3c88babaf0ed0e2e9": {
+   "board": "648ac42f6f736d23d5472007",
+   "name": "Content",
+   "color": "purple_dark",
+   "kind": "Soort werk",
+   "effect": "Filter: soort werk"
+  },
+  "6a070ee2c8a20d29bff1db37": {
+   "board": "648ac42f6f736d23d5472007",
+   "name": "To Do",
+   "color": "green",
+   "kind": "Status",
+   "effect": "Badge: To do"
+  },
+  "69789247a429f3e6a7a0dd65": {
+   "board": "648ac42f6f736d23d5472007",
+   "name": "Refit",
+   "color": "sky_dark",
+   "kind": "Soort werk",
+   "effect": "Filter: soort werk"
+  },
+  "6a350d232890f43be39a4e7a": {
+   "board": "648ac42f6f736d23d5472007",
+   "name": "NL",
+   "color": "orange",
+   "kind": "Land",
+   "effect": "Filter: land"
+  },
+  "6a350d232890f43be39a4e7b": {
+   "board": "648ac42f6f736d23d5472007",
+   "name": "PRINT",
+   "color": "sky_light",
+   "kind": "Soort werk",
+   "effect": "Filter: soort werk"
+  },
+  "6a350d232890f43be39a4e79": {
+   "board": "648ac42f6f736d23d5472007",
+   "name": "BE",
+   "color": "blue",
+   "kind": "Land",
+   "effect": "Filter: land"
+  },
+  "65af95767142fe119c5d9f29": {
+   "board": "65af95766bf4dbb0f7a48f2c",
+   "name": "BENELUX",
+   "color": "green",
+   "kind": "Land",
+   "effect": "Filter: land"
+  },
+  "65af95767142fe119c5d9f2a": {
+   "board": "65af95766bf4dbb0f7a48f2c",
+   "name": "BE",
+   "color": "yellow",
+   "kind": "Land",
+   "effect": "Filter: land"
+  },
+  "65af95767142fe119c5d9f33": {
+   "board": "65af95766bf4dbb0f7a48f2c",
+   "name": "NL",
+   "color": "red",
+   "kind": "Land",
+   "effect": "Filter: land"
+  },
+  "69de13de27789b6cf2c02bd8": {
+   "board": "65af95766bf4dbb0f7a48f2c",
+   "name": "LUX",
+   "color": "orange",
+   "kind": "Land",
+   "effect": "Filter: land"
+  },
+  "65af95767142fe119c5d9f35": {
+   "board": "65af95766bf4dbb0f7a48f2c",
+   "name": "REDESIGN",
+   "color": "purple",
+   "kind": "Soort werk",
+   "effect": "Filter: soort werk"
+  },
+  "686f947e5e6a9575af31b331": {
+   "board": "65af95766bf4dbb0f7a48f2c",
+   "name": "Waiting on input from supplier",
+   "color": "purple_dark",
+   "kind": "Status",
+   "effect": "Badge: Waiting"
+  },
+  "6afc7b0e3655c6ef4e750603": {
+   "board": "65af95766bf4dbb0f7a48f2c",
+   "name": "MMK AVAILABLE / BRIEFING DELIVERED",
+   "color": "green",
+   "kind": "Status",
+   "effect": "Badge: kan starten"
+  },
+  "65af95767142fe119c5d9f3b": {
+   "board": "65af95766bf4dbb0f7a48f2c",
+   "name": "(zonder naam)",
+   "color": "blue",
+   "kind": "Zonder naam",
+   "effect": "Negeren"
+  },
+  "62a731b461a1074e57826754": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "MMK AVAILABLE",
+   "color": "green",
+   "kind": "Status",
+   "effect": "Badge: kan starten"
+  },
+  "62a972d17cedc92b4606cfc7": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "LUX",
+   "color": "yellow",
+   "kind": "Land",
+   "effect": "Filter: land"
+  },
+  "63f5f1db86dc0b2fb966a04d": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "Landing Page",
+   "color": "blue",
+   "kind": "Soort werk",
+   "effect": "Filter: soort werk"
+  },
+  "62865a55b3904c6d775a82a8": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "NL",
+   "color": "orange",
+   "kind": "Land",
+   "effect": "Filter: land"
+  },
+  "63c67fb2af91a20189db7b27": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "TAKE OVER FROM LUX",
+   "color": "purple",
+   "kind": "Land",
+   "effect": "Filter: land"
+  },
+  "628b370d035a335bf057b762": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "BRANDPAGES & PDP's",
+   "color": "pink",
+   "kind": "Soort werk",
+   "effect": "Filter: soort werk"
+  },
+  "63f767b6ec694807d73b49de": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "BEL",
+   "color": "pink_dark",
+   "kind": "Land",
+   "effect": "Filter: land"
+  },
+  "676021aed615bac15e66eddc": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "BEL",
+   "color": "yellow_light",
+   "kind": "Land",
+   "effect": "Filter: land"
+  },
+  "64cd1dc5abdf4db149746c78": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "BE",
+   "color": "blue",
+   "kind": "Land",
+   "effect": "Filter: land"
+  },
+  "625e9c0f463b8c5145d040a6": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "WAITING ON INPUT (catman, suppliers, etc)",
+   "color": "purple_dark",
+   "kind": "Status",
+   "effect": "Badge: Waiting"
+  },
+  "628b4df76cc606050caf55d6": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "WAITING ON FEEDBACK",
+   "color": "lime",
+   "kind": "Status",
+   "effect": "Badge: Waiting"
+  },
+  "685143048663cb14ffe6f3fe": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "MMK+",
+   "color": "pink_light",
+   "kind": "Soort werk",
+   "effect": "Filter: soort werk"
+  },
+  "66548058025b1640c7fbf4f3": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "MMK AVAILABLE / BRIEFING DELIVERED",
+   "color": "green",
+   "kind": "Status",
+   "effect": "Badge: kan starten"
+  },
+  "651e6fcea845c1c10a6c632e": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "TPR LIST",
+   "color": "pink",
+   "kind": "Soort werk",
+   "effect": "Filter: soort werk"
+  },
+  "63930765346308031af19c8a": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "REUSE VISUALS",
+   "color": "sky",
+   "kind": "Soort werk",
+   "effect": "Filter: soort werk"
+  },
+  "6644c51009c6ad200eb9e570": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "WAITING ON MMK",
+   "color": "lime",
+   "kind": "Status",
+   "effect": "Badge: Waiting"
+  },
+  "64c79b55703033a0e581b0ce": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "MANUAL PAGE",
+   "color": "blue_dark",
+   "kind": "Soort werk",
+   "effect": "Filter: soort werk"
+  },
+  "64c27d278ebb663641e4a4ea": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "ON HOLD",
+   "color": "red_dark",
+   "kind": "Status",
+   "effect": "Badge: On hold"
+  },
+  "628b924e18cdae3a0bdb28b4": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "LEARNING",
+   "color": "black",
+   "kind": "Soort werk",
+   "effect": "Filter: soort werk"
+  },
+  "6811e8007ddfec82ffa9d046": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "CANCELED",
+   "color": "red_dark",
+   "kind": "Status",
+   "effect": "Verbergen"
+  },
+  "6823490e54491e407b5ea6a3": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "WAITING ON INPUT (catman, suppliers, etc)",
+   "color": "purple",
+   "kind": "Status",
+   "effect": "Badge: Waiting"
+  },
+  "6616acde2d586f62e3ffb8b6": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "WAITING ON INPUT",
+   "color": "purple",
+   "kind": "Status",
+   "effect": "Badge: Waiting"
+  },
+  "6b082436dc23c93efc090304": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "BELANGRIJK",
+   "color": "pink",
+   "kind": "Prioriteit",
+   "effect": "Vlag: dringend"
+  },
+  "667bccc1be39eeec42aacd60": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "TAKE OVER FROM NL",
+   "color": "orange",
+   "kind": "Land",
+   "effect": "Filter: land"
+  },
+  "68af1ec693f10b211713a677": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "BRIEFED TOO LATE",
+   "color": "red_dark",
+   "kind": "Info",
+   "effect": "Vlag: te laat gebriefd"
+  },
+  "625e9c0f463b8c5145d040a3": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "PRIO",
+   "color": "red",
+   "kind": "Prioriteit",
+   "effect": "Vlag: dringend"
+  },
+  "66a0e7d5cb4d1c6cf98b2523": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "TAKE OVER FROM BEL",
+   "color": "purple_dark",
+   "kind": "Land",
+   "effect": "Filter: land"
+  },
+  "69cfae3e625dca4d271a57d0": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "BRIEFING NOT COMPLETE",
+   "color": "pink_light",
+   "kind": "Status",
+   "effect": "Badge: Waiting"
+  },
+  "628b36e4a411d06a57fd7b3d": {
+   "board": "625e9c0db4ee3c43adc05108",
+   "name": "REPETITIVE TASK",
+   "color": "black",
+   "kind": "Soort werk",
+   "effect": "Filter: soort werk"
+  },
+  "6557423bb8cf520e8bd7e775": {
+   "board": "6557423bf73c6c24b47ca25c",
+   "name": "NEW",
+   "color": "blue",
+   "kind": "Soort werk",
+   "effect": "Filter: soort werk"
+  },
+  "6557423bb8cf520e8bd7e772": {
+   "board": "6557423bf73c6c24b47ca25c",
+   "name": "UPDATE",
+   "color": "pink",
+   "kind": "Soort werk",
+   "effect": "Filter: soort werk"
+  },
+  "661f83269f185d53f5f361ab": {
+   "board": "6557423bf73c6c24b47ca25c",
+   "name": "NL",
+   "color": "green",
+   "kind": "Land",
+   "effect": "Filter: land"
+  },
+  "6557423bb8cf520e8bd7e773": {
+   "board": "6557423bf73c6c24b47ca25c",
+   "name": "CANCELLED",
+   "color": "red",
+   "kind": "Status",
+   "effect": "Verbergen"
+  },
+  "6557423bb8cf520e8bd7e767": {
+   "board": "6557423bf73c6c24b47ca25c",
+   "name": "(zonder naam)",
+   "color": "green",
+   "kind": "Zonder naam",
+   "effect": "Negeren"
+  },
+  "6557423bb8cf520e8bd7e76f": {
+   "board": "6557423bf73c6c24b47ca25c",
+   "name": "ON HOLD",
+   "color": "orange",
+   "kind": "Status",
+   "effect": "Badge: On hold"
+  },
+  "6557423bb8cf520e8bd7e770": {
+   "board": "6557423bf73c6c24b47ca25c",
+   "name": "(zonder naam)",
+   "color": "yellow",
+   "kind": "Zonder naam",
+   "effect": "Negeren"
+  },
+  "64d1027d53ef33a7bd165ec4": {
+   "board": "64d1027de2501d3bb4ba0839",
+   "name": "BENELUX",
+   "color": "red",
+   "kind": "Land",
+   "effect": "Filter: land"
+  },
+  "64d1027d53ef33a7bd165eaa": {
+   "board": "64d1027de2501d3bb4ba0839",
+   "name": "NL",
+   "color": "green",
+   "kind": "Land",
+   "effect": "Filter: land"
+  },
+  "64d1027d53ef33a7bd165ea7": {
+   "board": "64d1027de2501d3bb4ba0839",
+   "name": "BE",
+   "color": "yellow",
+   "kind": "Land",
+   "effect": "Filter: land"
+  },
+  "64d1027d53ef33a7bd165eb0": {
+   "board": "64d1027de2501d3bb4ba0839",
+   "name": "LUX",
+   "color": "orange",
+   "kind": "Land",
+   "effect": "Filter: land"
+  },
+  "66cf08a18cb831604dd3e8a8": {
+   "board": "64d1027de2501d3bb4ba0839",
+   "name": "BE DONE",
+   "color": "pink_dark",
+   "kind": "Status",
+   "effect": "Badge: Done"
+  },
+  "66b0d5100aae87f31d5c3a91": {
+   "board": "64d1027de2501d3bb4ba0839",
+   "name": "ON HOLD",
+   "color": "red_light",
+   "kind": "Status",
+   "effect": "Badge: On hold"
+  },
+  "64d1027d53ef33a7bd165ecb": {
+   "board": "64d1027de2501d3bb4ba0839",
+   "name": "briefed to designers",
+   "color": "purple",
+   "kind": "Status",
+   "effect": "Badge: To do"
+  },
+  "64d1027d53ef33a7bd165eb7": {
+   "board": "64d1027de2501d3bb4ba0839",
+   "name": "WAITING ON FEEDBACK",
+   "color": "blue",
+   "kind": "Status",
+   "effect": "Badge: Waiting"
+  },
+  "642ed8344720c87ca4108676": {
+   "board": "642ed834de2705e4050fa3c8",
+   "name": "BEL",
+   "color": "green_light",
+   "kind": "Land",
+   "effect": "Filter: land"
+  },
+  "642ed8344720c87ca4108680": {
+   "board": "642ed834de2705e4050fa3c8",
+   "name": "LUX",
+   "color": "yellow",
+   "kind": "Land",
+   "effect": "Filter: land"
+  },
+  "64366b1caa31d5db704b50ae": {
+   "board": "642ed834de2705e4050fa3c8",
+   "name": "DM",
+   "color": "sky",
+   "kind": "Soort werk",
+   "effect": "Filter: soort werk"
+  },
+  "64366acede0512f993553418": {
+   "board": "642ed834de2705e4050fa3c8",
+   "name": "GOBE",
+   "color": "purple",
+   "kind": "Soort werk",
+   "effect": "Filter: soort werk"
+  },
+  "64366b16aa31d5db704b3b70": {
+   "board": "642ed834de2705e4050fa3c8",
+   "name": "WEB",
+   "color": "red",
+   "kind": "Soort werk",
+   "effect": "Filter: soort werk"
+  },
+  "66fbfac018fb53de792e67aa": {
+   "board": "642ed834de2705e4050fa3c8",
+   "name": "DUE",
+   "color": "red_dark",
+   "kind": "Prioriteit",
+   "effect": "Vlag: dringend"
+  },
+  "67adb815facd3928e8803c3e": {
+   "board": "642ed834de2705e4050fa3c8",
+   "name": "FILESTAGE",
+   "color": "pink",
+   "kind": "Soort werk",
+   "effect": "Filter: soort werk"
+  },
+  "650c067e87ed520e85cbb6d5": {
+   "board": "642ed834de2705e4050fa3c8",
+   "name": "NL",
+   "color": "blue_dark",
+   "kind": "Land",
+   "effect": "Filter: land"
+  },
+  "665ed0532364f76e534be557": {
+   "board": "642ed834de2705e4050fa3c8",
+   "name": "BE",
+   "color": "blue",
+   "kind": "Land",
+   "effect": "Filter: land"
+  },
+  "6a3a19d12418b81199cab8ed": {
+   "board": "642ed834de2705e4050fa3c8",
+   "name": "NL",
+   "color": "orange",
+   "kind": "Land",
+   "effect": "Filter: land"
+  },
+  "67ab4c310672b57728bb81e2": {
+   "board": "642ed834de2705e4050fa3c8",
+   "name": "Filestage",
+   "color": "pink",
+   "kind": "Soort werk",
+   "effect": "Filter: soort werk"
+  },
+  "69c244ad9810973009f4b994": {
+   "board": "642ed834de2705e4050fa3c8",
+   "name": "CRM",
+   "color": "sky",
+   "kind": "Soort werk",
+   "effect": "Filter: soort werk"
+  },
+  "6a3a19d12418b81199cab8ee": {
+   "board": "642ed834de2705e4050fa3c8",
+   "name": "PRINT",
+   "color": "sky_light",
+   "kind": "Soort werk",
+   "effect": "Filter: soort werk"
+  },
+  "67a48ce20acb5adeed92a137": {
+   "board": "642ed834de2705e4050fa3c8",
+   "name": "NEED INPUT",
+   "color": "orange",
+   "kind": "Status",
+   "effect": "Badge: Waiting"
+  },
+  "67adb829b78d038576bb2a6e": {
+   "board": "642ed834de2705e4050fa3c8",
+   "name": "FILESTAGE",
+   "color": "pink_light",
+   "kind": "Soort werk",
+   "effect": "Filter: soort werk"
+  },
+  "63bd67d17eabf59db17082b0": {
+   "board": "63bd67d19f0b5a01775653d1",
+   "name": "MMK AVAILABLE / BRIEFING DELIVERED",
+   "color": "green",
+   "kind": "Status",
+   "effect": "Badge: kan starten"
+  },
+  "63e626f39fb8aad967b07d09": {
+   "board": "63bd67d19f0b5a01775653d1",
+   "name": "NL",
+   "color": "orange",
+   "kind": "Land",
+   "effect": "Filter: land"
+  },
+  "63e4c5d82df335971fd8ac31": {
+   "board": "63bd67d19f0b5a01775653d1",
+   "name": "Laurent",
+   "color": "black_dark",
+   "kind": "Persoon",
+   "effect": "Negeren"
+  },
+  "63e4defa8c2c6ea063c60830": {
+   "board": "63bd67d19f0b5a01775653d1",
+   "name": "Fazilet",
+   "color": "pink_light",
+   "kind": "Persoon",
+   "effect": "Negeren"
+  },
+  "63bd67d17eabf59db17082ba": {
+   "board": "63bd67d19f0b5a01775653d1",
+   "name": "WAITING ON INPUT",
+   "color": "purple",
+   "kind": "Status",
+   "effect": "Badge: Waiting"
+  },
+  "63bd67d17eabf59db17082bf": {
+   "board": "63bd67d19f0b5a01775653d1",
+   "name": "BE",
+   "color": "blue",
+   "kind": "Land",
+   "effect": "Filter: land"
+  },
+  "63bd67d17eabf59db17082bd": {
+   "board": "63bd67d19f0b5a01775653d1",
+   "name": "IMPORTANT",
+   "color": "red_light",
+   "kind": "Prioriteit",
+   "effect": "Vlag: dringend"
+  },
+  "661d35f763ed2e91af98fdea": {
+   "board": "63bd67d19f0b5a01775653d1",
+   "name": "BENELUX",
+   "color": "black_dark",
+   "kind": "Land",
+   "effect": "Filter: land"
+  },
+  "66b0edcfa808cc7a152b03ea": {
+   "board": "63bd67d19f0b5a01775653d1",
+   "name": "LUX",
+   "color": "yellow",
+   "kind": "Land",
+   "effect": "Filter: land"
+  },
+  "63e6263dbd8596130a11a225": {
+   "board": "63bd67d19f0b5a01775653d1",
+   "name": "Edona",
+   "color": "blue_dark",
+   "kind": "Persoon",
+   "effect": "Negeren"
+  },
+  "6a9153e84e246074836d5034": {
+   "board": "63bd67d19f0b5a01775653d1",
+   "name": "BELGIUM",
+   "color": "red_dark",
+   "kind": "Land",
+   "effect": "Filter: land"
+  },
+  "65771df8ac25289ff4edc251": {
+   "board": "63bd67d19f0b5a01775653d1",
+   "name": "MMK(s) MISSING",
+   "color": "red",
+   "kind": "Status",
+   "effect": "Badge: Waiting"
+  },
+  "676a5d21a4f3df7d5647a7d0": {
+   "board": "63bd67d19f0b5a01775653d1",
+   "name": "PRINT",
+   "color": "sky_light",
+   "kind": "Soort werk",
+   "effect": "Filter: soort werk"
+  },
+  "69e73ea6f00ed6009adda4e0": {
+   "board": "63bd67d19f0b5a01775653d1",
+   "name": "ONGOING",
+   "color": "orange_light",
+   "kind": "Status",
+   "effect": "Badge: In progress"
+  },
+  "64144ad2e064d1dc8586b522": {
+   "board": "63bd67d19f0b5a01775653d1",
+   "name": "WAITING ON INPUT (catman, suppliers, etc)",
+   "color": "purple_dark",
+   "kind": "Status",
+   "effect": "Badge: Waiting"
+  },
+  "6729acb6746b5441a91b2ea8": {
+   "board": "63bd67d19f0b5a01775653d1",
+   "name": "Team Content",
+   "color": "purple_light",
+   "kind": "Soort werk",
+   "effect": "Filter: soort werk"
+  },
+  "6752a5e7197d54cb4fe36f62": {
+   "board": "63bd67d19f0b5a01775653d1",
+   "name": "SAP TESTING",
+   "color": "red_dark",
+   "kind": "Soort werk",
+   "effect": "Filter: soort werk"
+  },
+  "63bd67d17eabf59db17082b7": {
+   "board": "63bd67d19f0b5a01775653d1",
+   "name": "(zonder naam)",
+   "color": "orange",
+   "kind": "Zonder naam",
+   "effect": "Negeren"
+  },
+  "63bd67d17eabf59db17082b4": {
+   "board": "63bd67d19f0b5a01775653d1",
+   "name": "(zonder naam)",
+   "color": "yellow",
+   "kind": "Zonder naam",
+   "effect": "Negeren"
+  },
+  "64d4bfcc53ef33a7bd590e55": {
+   "board": "64d4bfccf9629fae01841f52",
+   "name": "W1-4",
+   "color": "yellow_light",
+   "kind": "Planning (week)",
+   "effect": "Filter: week"
+  },
+  "64d4bfcc53ef33a7bd590e5b": {
+   "board": "64d4bfccf9629fae01841f52",
+   "name": "incl. subthema",
+   "color": "black_dark",
+   "kind": "Soort werk",
+   "effect": "Filter: soort werk"
+  },
+  "64d4bfcc53ef33a7bd590e50": {
+   "board": "64d4bfccf9629fae01841f52",
+   "name": "W20-21",
+   "color": "purple_light",
+   "kind": "Planning (week)",
+   "effect": "Filter: week"
+  },
+  "64d4bfcc53ef33a7bd590e5e": {
+   "board": "64d4bfccf9629fae01841f52",
+   "name": "W26-28",
+   "color": "sky_light",
+   "kind": "Planning (week)",
+   "effect": "Filter: week"
+  },
+  "64d4bfcc53ef33a7bd590e52": {
+   "board": "64d4bfccf9629fae01841f52",
+   "name": "W12-15",
+   "color": "orange_light",
+   "kind": "Planning (week)",
+   "effect": "Filter: week"
+  },
+  "64d4bfcc53ef33a7bd590e5d": {
+   "board": "64d4bfccf9629fae01841f52",
+   "name": "W16-19",
+   "color": "red_light",
+   "kind": "Planning (week)",
+   "effect": "Filter: week"
+  },
+  "64e7163988b4849cc4f9d92c": {
+   "board": "64d4bfccf9629fae01841f52",
+   "name": "W22-25",
+   "color": "blue_light",
+   "kind": "Planning (week)",
+   "effect": "Filter: week"
+  },
+  "6758042e6e07475ec2a924c6": {
+   "board": "64d4bfccf9629fae01841f52",
+   "name": "W29-32",
+   "color": "lime",
+   "kind": "Planning (week)",
+   "effect": "Filter: week"
+  },
+  "686bb7946f6e4e5d9af90c86": {
+   "board": "64d4bfccf9629fae01841f52",
+   "name": "MP POS wk 36-40",
+   "color": "pink_light",
+   "kind": "Planning (week)",
+   "effect": "Filter: week"
+  },
+  "68ef5b48c3f04f29bb5a9d1e": {
+   "board": "64d4bfccf9629fae01841f52",
+   "name": "wk 49-52",
+   "color": "red",
+   "kind": "Planning (week)",
+   "effect": "Filter: week"
+  },
+  "68b6a971a29190fc7353903f": {
+   "board": "64d4bfccf9629fae01841f52",
+   "name": "wk 45-48",
+   "color": "purple",
+   "kind": "Planning (week)",
+   "effect": "Filter: week"
+  },
+  "6939360620a31ba01237c709": {
+   "board": "64d4bfccf9629fae01841f52",
+   "name": "MP wk 5-8",
+   "color": "green",
+   "kind": "Planning (week)",
+   "effect": "Filter: week"
+  },
+  "6859a57dc0b10d3a82bd24b3": {
+   "board": "64d4bfccf9629fae01841f52",
+   "name": "Wk 33-35",
+   "color": "blue",
+   "kind": "Planning (week)",
+   "effect": "Filter: week"
+  },
+  "6945671d9c820d991fdccfbe": {
+   "board": "64d4bfccf9629fae01841f52",
+   "name": "MP wk 8-11",
+   "color": "purple_dark",
+   "kind": "Planning (week)",
+   "effect": "Filter: week"
+  },
+  "63bd6c6dc844c002c4d32c9f": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "name": "MMK AVAILABLE",
+   "color": "green",
+   "kind": "Status",
+   "effect": "Badge: kan starten"
+  },
+  "63c67ffd61eee001ecc1cbce": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "name": "TAKE OVER FROM BEL",
+   "color": "purple_dark",
+   "kind": "Land",
+   "effect": "Filter: land"
+  },
+  "6888b94c5d7f5461599db5d5": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "name": "J DEZE WEEK",
+   "color": "pink",
+   "kind": "Persoon",
+   "effect": "Negeren"
+  },
+  "64c7903bbb7241a9e1996472": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "name": "Landing Page",
+   "color": "blue",
+   "kind": "Soort werk",
+   "effect": "Filter: soort werk"
+  },
+  "63be5556ecd504015c44e3b2": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "name": "BRANDPAGES & PDP's",
+   "color": "pink",
+   "kind": "Soort werk",
+   "effect": "Filter: soort werk"
+  },
+  "63bd6348d4794d03abab151b": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "name": "REUSE VISUALS",
+   "color": "sky",
+   "kind": "Soort werk",
+   "effect": "Filter: soort werk"
+  },
+  "6851427fc33ac0cdb68666ca": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "name": "MMK+",
+   "color": "pink_light",
+   "kind": "Soort werk",
+   "effect": "Filter: soort werk"
+  },
+  "646b219d9657d99eeaf5fa5e": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "name": "LUX",
+   "color": "yellow",
+   "kind": "Land",
+   "effect": "Filter: land"
+  },
+  "64e5f3605f8fa648497baa98": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "name": "MANUAL PAGE",
+   "color": "blue_dark",
+   "kind": "Soort werk",
+   "effect": "Filter: soort werk"
+  },
+  "68233cdf3cf71aadef17f87c": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "name": "MMK AVAILABLE / BRIEFING DELIVERED",
+   "color": "green",
+   "kind": "Status",
+   "effect": "Badge: kan starten"
+  },
+  "656b3cc0a836b96bd49ee2d5": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "name": "TPR LIST",
+   "color": "pink",
+   "kind": "Soort werk",
+   "effect": "Filter: soort werk"
+  },
+  "665711799abd3e220fdffb40": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "name": "Briefed too late",
+   "color": "black_light",
+   "kind": "Info",
+   "effect": "Vlag: te laat gebriefd"
+  },
+  "6accdff642141052cdfb5746": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "name": "BEL",
+   "color": "yellow_light",
+   "kind": "Land",
+   "effect": "Filter: land"
+  },
+  "6644c535c515e47d97145be4": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "name": "WAITING ON MMK",
+   "color": "lime",
+   "kind": "Status",
+   "effect": "Badge: Waiting"
+  },
+  "63bd656f704fd40060c037c7": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "name": "LEARNING",
+   "color": "black",
+   "kind": "Soort werk",
+   "effect": "Filter: soort werk"
+  },
+  "666305812b29cf7f1acaf901": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "name": "CANCELLED",
+   "color": "red_dark",
+   "kind": "Status",
+   "effect": "Verbergen"
+  },
+  "63bd625746e132020f968356": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "name": "WAITING ON INPUT (catman, suppliers, etc)",
+   "color": "purple",
+   "kind": "Status",
+   "effect": "Badge: Waiting"
+  },
+  "6899a13dd156538a5d71d0f3": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "name": "TO DO DURING HOLIDAYS JENNI",
+   "color": "yellow_light",
+   "kind": "Persoon",
+   "effect": "Negeren"
+  },
+  "63be553dbc5b5300ec72698a": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "name": "WAITING ON FEEDBACK",
+   "color": "lime",
+   "kind": "Status",
+   "effect": "Badge: Waiting"
+  },
+  "63bd656f704fd40060c03774": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "name": "REPETITIVE TASK",
+   "color": "black",
+   "kind": "Soort werk",
+   "effect": "Filter: soort werk"
+  },
+  "665db826c075bba8e1336182": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "name": "WAITING ON INPUT",
+   "color": "purple",
+   "kind": "Status",
+   "effect": "Badge: Waiting"
+  },
+  "642d71476986df863a2a189c": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "name": "DIVERSITEITSCOMITE",
+   "color": "yellow",
+   "kind": "Soort werk",
+   "effect": "Filter: soort werk"
+  },
+  "6890779938476d4f3821941b": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "name": "IN REVIEW",
+   "color": "green_light",
+   "kind": "Status",
+   "effect": "Badge: Review"
+  },
+  "63f5e7719e5ec4ac5a944d2a": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "name": "MANUAL PROMO",
+   "color": "blue_dark",
+   "kind": "Soort werk",
+   "effect": "Filter: soort werk"
+  },
+  "665087deebe808c4064e91fc": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "name": "waiting on input",
+   "color": "sky_light",
+   "kind": "Status",
+   "effect": "Badge: Waiting"
+  },
+  "62c57d5a5845ddb374247600": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "name": "PRIO",
+   "color": "red",
+   "kind": "Prioriteit",
+   "effect": "Vlag: dringend"
+  },
+  "62c57d5a5845ddb374247601": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "name": "NL",
+   "color": "orange",
+   "kind": "Land",
+   "effect": "Filter: land"
+  },
+  "660d6139c1c206d85bcfad51": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "name": "ON HOLD",
+   "color": "red_dark",
+   "kind": "Status",
+   "effect": "Badge: On hold"
+  },
+  "63c69637058861001af3fb4f": {
+   "board": "62c57d5a0b0f305abdc47b41",
+   "name": "EMAIL & APP visuals",
+   "color": "red_light",
+   "kind": "Soort werk",
+   "effect": "Filter: soort werk"
+  }
+ }
+}

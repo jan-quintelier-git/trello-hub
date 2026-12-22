@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trello Hub</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%230c66e4'/%3E%3Crect x='4' y='4' width='7' height='14' rx='1.5' fill='%23fff'/%3E%3Crect x='13' y='4' width='7' height='9' rx='1.5' fill='%23fff'/%3E%3C/svg%3E">
+<meta name="claude:search" content="Persoonlijke Trello Hub: een Kanban-overzicht van al je Trello-kaarten over meerdere boards heen, in vijf uniforme kolommen (To do, In progress, Waiting, Review, Done). Je filtert op board, land, soort werk en deadline, ziet te late kaarten bovenaan en kunt per board groeperen in swimlanes. Gebouwd in de stijl van Trello, met een demomodus.">
+<style>
+:root{color-scheme:light dark;
+--bg1:light-dark(#0c66e4,#0b2a5b);--bg2:light-dark(#6e5dc6,#2b1f5c);
+--list:light-dark(#f1f2f4,#101204);--card:light-dark(#fff,#22272b);--ink:light-dark(#172b4d,#b6c2cf);--ink2:light-dark(#44546f,#9fadbc);
+--line:light-dark(#091e4224,#a6c5e229);--top:light-dark(#ffffffeb,#1d2125eb);--red:#c9372c;--orange:#c25100;--focus:#388bff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans",Ubuntu,"Helvetica Neue",sans-serif;color:var(--ink);overflow-x:clip}
+html{min-height:100%;background:linear-gradient(135deg,var(--bg1),var(--bg2))}
+button,select,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:12px;padding:8px 16px;background:var(--top);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:8px;font-weight:700;font-size:16px;margin-right:auto}
+.logo svg{flex:none}
+.state{color:var(--ink2);font-size:12px}
+.btn{border:0;border-radius:4px;padding:6px 12px;min-height:32px;background:light-dark(#091e420f,#a1bdd914);cursor:pointer;font-weight:500}
+.btn:hover{background:light-dark(#091e4224,#a6c5e229)}
+.btn.primary{background:#0c66e4;color:#fff}.btn.primary:hover{background:#0055cc}
+.me{display:flex;align-items:center;gap:6px;font-weight:500}
+.av{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:#6e5dc6;color:#fff;font-size:12px;font-weight:700;flex:none}
+.av.sm{width:22px;height:22px;font-size:10px;margin-left:-4px;border:2px solid var(--card)}
+@media(max-width:640px){.state,.me span{display:none}}
+</style>
+<header class="top">
+  <div class="logo"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="5" fill="#0c66e4"/><rect x="4" y="4" width="7" height="14" rx="1.5" fill="#fff"/><rect x="13" y="4" width="7" height="9" rx="1.5" fill="#fff"/></svg>Trello Hub</div>
+  <span class="state" id="state"></span>
+  <button class="btn" id="refresh" type="button">Vernieuwen</button>
+  <span class="me" id="me"></span>
+  <button class="btn" id="logout" type="button" hidden>Uitloggen</button>
+</header>
+
+<style>
+.banner{margin:12px 16px 0;padding:8px 12px;border-radius:8px;background:light-dark(#fff7d6,#533f04);color:light-dark(#533f04,#f8e6a0);font-size:13px}
+.banner.err{background:light-dark(#ffeceb,#5d1f1a);color:light-dark(#ae2e24,#ffd5d2)}
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;padding:12px 16px 0}
+.tabs{display:flex;gap:4px;background:#ffffff29;padding:3px;border-radius:8px}
+.tab{border:0;background:none;color:#fff;padding:6px 12px;border-radius:6px;font-weight:600;cursor:pointer;min-height:32px}
+.tab[aria-selected=true]{background:var(--card);color:var(--ink)}
+.tab b{font-weight:500;opacity:.75;margin-left:4px}
+.stats{display:flex;flex-wrap:wrap;gap:6px}
+.stat{background:#ffffff29;color:#fff;border-radius:16px;padding:3px 10px;font-size:13px}
+.stat strong{font-size:14px}
+.stat.hot{background:#c9372c}
+.filters{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:10px 16px}
+.filters select,.filters input[type=search]{min-height:32px;border-radius:4px;border:0;background:var(--card);padding:4px 8px;max-width:180px}
+.filters input[type=search]{width:170px}
+.chk{display:flex;align-items:center;gap:6px;color:#fff;font-weight:500;cursor:pointer;min-height:32px}
+.chk input{width:16px;height:16px}
+.linkbtn{background:none;border:0;color:#fff;text-decoration:underline;cursor:pointer;min-height:32px}
+</style>
+<div id="banner"></div>
+<section class="bar">
+  <div class="tabs" role="tablist">
+    <button class="tab" role="tab" id="tab-mine" type="button" aria-selected="true">Mijn taken<b id="n-mine"></b></button>
+    <button class="tab" role="tab" id="tab-briefed" type="button" aria-selected="false">Door mij gebriefd<b id="n-briefed"></b></button>
+  </div>
+  <div class="stats" id="stats"></div>
+</section>
+<section class="filters" aria-label="Filters">
+  <input type="search" id="f-q" placeholder="Zoek een kaart" aria-label="Zoek een kaart">
+  <select id="f-board" aria-label="Board"></select>
+  <select id="f-land" aria-label="Land"></select>
+  <select id="f-soort" aria-label="Soort werk"></select>
+  <select id="f-week" aria-label="Week"></select>
+  <select id="f-due" aria-label="Deadline">
+    <option value="">Alle deadlines</option>
+    <option value="overdue">Te laat</option>
+    <option value="soon">Te laat of binnen 48 uur</option>
+    <option value="week">Binnen 7 dagen</option>
+  </select>
+  <label class="chk"><input type="checkbox" id="f-urgent"> Enkel dringend</label>
+  <label class="chk"><input type="checkbox" id="f-group"> Groeperen per board</label>
+  <button class="linkbtn" id="f-clear" type="button">Wis filters</button>
+</section>
+
+<style>
+.alert{margin:0 16px 12px;padding:10px 12px;border-radius:12px;background:var(--list)}
+.alert h2{margin:0 0 8px;font-size:14px;display:flex;gap:8px;align-items:center}
+.alert h2 span{color:var(--ink2);font-weight:400}
+.strip{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scroll-snap-type:x mandatory}
+.mini{flex:none;scroll-snap-align:start;width:230px;background:var(--card);border-radius:8px;padding:8px 10px;box-shadow:0 1px 1px #091e4240;text-decoration:none;color:inherit;border-left:4px solid var(--orange)}
+.mini.over{border-left-color:var(--red)}
+.mini strong{display:block;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mini small{color:var(--ink2)}
+.mini .when{color:var(--orange);font-weight:600}.mini.over .when{color:var(--red)}
+</style>
+<section id="alert"></section>
+
+<style>
+.boardwrap{overflow-x:auto;padding:0 16px 24px}
+.cols{display:grid;grid-template-columns:repeat(5,minmax(240px,1fr));gap:12px;min-width:1260px;align-items:start}
+.col{background:var(--list);border-radius:12px;padding:8px;display:flex;flex-direction:column;gap:8px}
+.colhead{display:flex;align-items:center;justify-content:space-between;padding:4px 6px;font-weight:600}
+.colhead small{font-weight:400;color:var(--ink2)}
+.count{background:light-dark(#091e420f,#a1bdd914);border-radius:10px;padding:0 8px;font-size:12px;font-weight:600}
+.empty{color:var(--ink2);font-size:13px;padding:4px 6px 8px}
+.lane{margin-top:16px}
+.lane h3{margin:0 0 8px;color:#fff;font-size:15px;display:flex;align-items:center;gap:8px}
+.lane .colhead{font-size:13px}
+.card{display:block;background:var(--card);border-radius:8px;padding:8px 10px;box-shadow:0 1px 1px #091e4240,0 0 1px #091e424f;text-decoration:none;color:inherit}
+.card:hover{outline:2px solid var(--focus)}
+.row{display:flex;flex-wrap:wrap;gap:4px;align-items:center}
+.ttl{margin:6px 0;font-weight:400;overflow-wrap:anywhere}
+.bchip{font-size:11px;font-weight:700;border-radius:3px;padding:1px 6px;color:#fff}
+.pill{font-size:12px;border-radius:3px;padding:1px 6px;font-weight:500;color:#172b4d;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pill.dk{color:#fff}
+.pill.src{font-style:italic}
+.badge{font-size:11px;border-radius:3px;padding:0 5px;color:#172b4d}
+.badge.dk{color:#fff}
+.foot{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:6px;font-size:12px;color:var(--ink2)}
+.due{display:inline-flex;gap:4px;align-items:center;border-radius:3px;padding:1px 5px}
+.due.over{background:#c9372c;color:#fff}.due.soon{background:#f5cd47;color:#172b4d}.due.ok{background:#1f845a;color:#fff}
+.flag{background:#ae2e24;color:#fff;border-radius:3px;padding:1px 5px;font-weight:600}
+.flag.late{background:#626f86}
+.warn{background:#ffeceb;color:#ae2e24;border-radius:3px;padding:1px 5px;font-weight:600}
+.avs{margin-left:auto;display:flex;padding-left:4px}
+.note{color:#ffffffcc;font-size:12px;padding:8px 16px 24px}
+</style>
+<main class="boardwrap" id="board" aria-live="polite"></main>
+<p class="note" id="note"></p>
+
+<style>
+.login{position:fixed;inset:0;display:grid;place-items:center;padding:16px;background:#091e4299;z-index:10}
+.login>div{background:var(--card);border-radius:12px;padding:28px;max-width:420px;box-shadow:0 8px 24px #091e4240}
+.login h1{margin:0 0 8px;font-size:22px}
+.login p{margin:0 0 16px;color:var(--ink2)}
+</style>
+<div class="login" id="login" hidden>
+  <div>
+    <h1>Log in met Trello</h1>
+    <p>De Hub toont alle kaarten waaraan je bent toegewezen, over al je boards heen. Hij leest enkel en wijzigt niets in Trello.</p>
+    <button class="btn primary" id="login-btn" type="button">Inloggen met Trello</button>
+  </div>
+</div>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
